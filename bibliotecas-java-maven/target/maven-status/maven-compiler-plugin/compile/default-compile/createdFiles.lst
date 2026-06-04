@@ -1,0 +1,7 @@
+br\com\guimmotta\bibliotecas\service\JsonService.class
+br\com\guimmotta\bibliotecas\model\Produto.class
+br\com\guimmotta\bibliotecas\service\ColecaoService.class
+br\com\guimmotta\bibliotecas\App.class
+br\com\guimmotta\bibliotecas\model\Cliente.class
+br\com\guimmotta\bibliotecas\service\ClienteService.class
+br\com\guimmotta\bibliotecas\service\TextoService.class

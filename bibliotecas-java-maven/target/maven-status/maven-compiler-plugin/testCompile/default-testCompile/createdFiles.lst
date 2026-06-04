@@ -1,0 +1,5 @@
+br\com\guimmotta\bibliotecas\ClienteServiceTest.class
+br\com\guimmotta\bibliotecas\JsonServiceTest.class
+br\com\guimmotta\bibliotecas\AllTests.class
+br\com\guimmotta\bibliotecas\ColecaoServiceTest.class
+br\com\guimmotta\bibliotecas\TextoServiceTest.class
